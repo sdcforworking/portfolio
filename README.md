@@ -1,6 +1,6 @@
-<img src="assets/profile.jpg" align="right" width="160" alt="심대천 프로필 사진">
-
 # 심대천
+
+<img src="assets/profile.jpg" align="right" width="160" alt="심대천 프로필 사진">
 
 **지반조사 엔지니어 · 업무 자동화**
 
@@ -15,14 +15,15 @@
 
 ## 한눈에
 
-| 항목 | 내용 |
-|---|---|
-| 현재 | 셀파이엔씨(주) 지반조사2부 사원 (2025.02 ~ 현재) |
-| 전문 분야 | 지반조사(시추·표준관입·공내재하·투수·물리탐사) 계획·인허가·보고서, 지하수·수질 |
-| 참여 과업 | 20여 건: 전력구 터널, 500kV HVDC 송전선로, 해상·육상 풍력, 도로·교량, 재해복구 → [과업 목록](projects.md) |
-| 만든 도구 | 파이썬 스크립트 130여 개(약 1.6만 줄), 데스크톱 앱 4개, CAD LISP 10여 개 → [도구 소개](tools.md) |
-| 연구 | XGBoost로 제주도 지하수 염소이온 농도 예측, 우수논문상(2022) → [연구](research.md) |
-| 자격 | 수질환경기사(2022), 토양환경기사(2023), TOEIC 910(2023) |
+<table>
+<tr><th nowrap>항목</th><th>내용</th></tr>
+<tr><td nowrap>현재</td><td>셀파이엔씨(주) 지반조사2부 사원 (2025.02 ~ 현재)</td></tr>
+<tr><td nowrap>전문 분야</td><td>지반조사(시추·표준관입·공내재하·투수·물리탐사) 계획·인허가·보고서, 지하수·수질</td></tr>
+<tr><td nowrap>참여 과업</td><td>20여 건: 전력구 터널, 500kV HVDC 송전선로, 해상·육상 풍력, 도로·교량, 재해복구 → <a href="projects.md">과업 목록</a></td></tr>
+<tr><td nowrap>만든 도구</td><td>파이썬 스크립트 130여 개(약 1.6만 줄), 데스크톱 앱 4개, CAD LISP 10여 개 → <a href="tools.md">도구 소개</a></td></tr>
+<tr><td nowrap>연구</td><td>XGBoost로 제주도 지하수 염소이온 농도 예측, 우수논문상(2022) → <a href="research.md">연구</a></td></tr>
+<tr><td nowrap>자격</td><td>수질환경기사(2022), 토양환경기사(2023), TOEIC 910(2023)</td></tr>
+</table>
 
 ---
 
@@ -54,10 +55,11 @@
 
 ## 학력
 
-| 기간 | 학교 | 전공 | 학점 |
-|---|---|---|---|
-| 2022.03 ~ 2024.02 | 강원대학교 대학원 (지하수토양환경연구실) | 지구환경과학 석사 | 3.39 / 4.5 |
-| 2015.03 ~ 2022.02 | 강원대학교 자연과학대학 | 지질학 학사 | 전공 3.92 / 4.5 |
+<table>
+<tr><th nowrap>기간</th><th>학교</th><th nowrap>전공</th><th nowrap>학점</th></tr>
+<tr><td nowrap>2022.03 ~ 2024.02</td><td>강원대학교 대학원 (지하수토양환경연구실)</td><td nowrap>지구환경과학 석사</td><td nowrap>3.39 / 4.5</td></tr>
+<tr><td nowrap>2015.03 ~ 2022.02</td><td>강원대학교 자연과학대학</td><td nowrap>지질학 학사</td><td nowrap>전공 3.92 / 4.5</td></tr>
+</table>
 
 병역: 육군 병장 만기 전역 (2016.01 ~ 2017.10)
 
@@ -65,12 +67,13 @@
 
 ## 기술
 
-| 분야 | 내용 |
-|---|---|
-| 지반·지질 | 시추조사, 표준관입시험(SPT), 공내재하시험(PMT), 현장투수·수압시험, 탄성파·전기비저항 탐사, RMR 암반분류, 설계지반정수 |
-| 지하수·환경 | 수질 분석, 지하수 수위·유속 측정, 토양·지하수 오염조사 |
-| 프로그래밍 | Python (pandas, openpyxl, PyMuPDF, pyproj, scikit-learn, XGBoost, tkinter/customtkinter, PyInstaller), Windows COM 자동화(한글·엑셀), AutoLISP |
-| 프로그램 | AutoCAD·CADian, XsiteMap(주상도), Illustrator, 한글, Excel, Git, Claude Code |
+<table>
+<tr><th nowrap>분야</th><th>내용</th></tr>
+<tr><td nowrap>지반·지질</td><td>시추조사, 표준관입시험(SPT), 공내재하시험(PMT), 현장투수·수압시험, 탄성파·전기비저항 탐사, RMR 암반분류, 설계지반정수</td></tr>
+<tr><td nowrap>지하수·환경</td><td>수질 분석, 지하수 수위·유속 측정, 토양·지하수 오염조사</td></tr>
+<tr><td nowrap>프로그래밍</td><td>Python (pandas, openpyxl, PyMuPDF, pyproj, scikit-learn, XGBoost, tkinter/customtkinter, PyInstaller), Windows COM 자동화(한글·엑셀), AutoLISP</td></tr>
+<tr><td nowrap>프로그램</td><td>AutoCAD·CADian, XsiteMap(주상도), Illustrator, 한글, Excel, Git, Claude Code</td></tr>
+</table>
 
 ---
 
