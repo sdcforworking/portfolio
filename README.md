@@ -40,8 +40,6 @@
 
 ## 주요 과업
 
-<img src="assets/timeline.png" width="100%" alt="주요 과업 기간 타임라인">
-
 <table width="100%">
 <tr><th>과업</th><th nowrap>규모</th><th>한 일</th></tr>
 <tr><td>500kV HVDC 동해안–신가평 송전선로 (10공구)</td><td nowrap>철탑 46기<br>시추 120여 공</td><td>주상도·지층단면도, 암종별 설계지반정수, 보고서 본문·부록, 굴착행위 종료신고</td></tr>
