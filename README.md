@@ -13,14 +13,7 @@
 
 <br clear="right">
 
-<table width="100%">
-<tr>
-<td width="25%" valign="top"><sub>현재</sub><br><b>셀파이엔씨(주)<br>지반조사2부</b></td>
-<td width="25%" valign="top"><sub>경력</sub><br><b>2025.02 ~ 현재<br>참여 과업 20여 건</b></td>
-<td width="25%" valign="top"><sub>학력</sub><br><b>강원대 대학원<br>지구환경과학 석사</b></td>
-<td width="25%" valign="top"><sub>자격</sub><br><b>수질환경기사<br>토양환경기사</b></td>
-</tr>
-</table>
+<img src="assets/summary.png" width="100%" alt="현재 셀파이엔씨(주) 지반조사2부 · 경력 2025.02~현재, 참여 과업 20여 건 · 강원대 대학원 지구환경과학 석사 · 수질환경기사, 토양환경기사">
 
 ---
 
