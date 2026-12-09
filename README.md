@@ -79,7 +79,7 @@
 
 ---
 
-## 다룰 줄 아는 것
+## 스킬
 
 <table width="100%">
 <tr><th nowrap>분야</th><th>내용</th></tr>
