@@ -10,7 +10,7 @@
 
 ### 1. 500kV HVDC 동해안–신가평 송전선로 지반조사 (10공구)
 
-<table>
+<table width="100%">
 <tr><th nowrap>구분</th><th>내용</th></tr>
 <tr><td nowrap>기간</td><td>2025.06 ~ 2026.12</td></tr>
 <tr><td nowrap>규모</td><td>철탑 46기, 시추 122공, 표준관입시험 720회, 공내재하시험 46회, 토질시험 46회, 굴절법 탄성파 2측선</td></tr>
@@ -20,7 +20,7 @@
 
 ### 2. 서산–당진 전력구 2차 설계 지반조사 (육상·해상)
 
-<table>
+<table width="100%">
 <tr><th nowrap>구분</th><th>내용</th></tr>
 <tr><td nowrap>기간</td><td>2025.05 ~ 2026.09</td></tr>
 <tr><td nowrap>규모</td><td>시추 62공(1·2·3차, 육상·해상), 표준관입·현장투수·수압·공내전단·공내재하·양수·순간충격·유향유속시험, 전기비저항탐사(육상·해상), 시추공영상, 실내 토질·암석시험, RMR</td></tr>
@@ -29,7 +29,7 @@
 
 ### 3. 용인 반도체 클러스터 일반산업단지 전기공급시설 2단계
 
-<table>
+<table width="100%">
 <tr><th nowrap>구분</th><th>내용</th></tr>
 <tr><td nowrap>기간</td><td>2026.10 ~ 진행 중</td></tr>
 <tr><td nowrap>규모</td><td>시추 33공(수직구 3곳 포함), 시추기 3대 운용</td></tr>
@@ -39,7 +39,7 @@
 
 ### 4. 평택 연결전력구 지반조사 (NATM 터널, 수직구 3곳)
 
-<table>
+<table width="100%">
 <tr><th nowrap>구분</th><th>내용</th></tr>
 <tr><td nowrap>기간</td><td>2026.04 ~ 2026.11</td></tr>
 <tr><td nowrap>규모</td><td>시추 6공 + 기존 시추공 5공 활용, 시험·탐사 10여 종(SPT, 공내재하, BST, 현장투수·수압, 양수·순간충격·유향유속, GPR, 하향식탄성파, 전기비저항, 시추공영상, 실내시험, RMR)</td></tr>
@@ -48,7 +48,7 @@
 
 ### 5. 정읍지역 전력구공사 (신정읍SS 인출) 설계 지반조사
 
-<table>
+<table width="100%">
 <tr><th nowrap>구분</th><th>내용</th></tr>
 <tr><td nowrap>기간</td><td>2026.08 ~ 진행 중</td></tr>
 <tr><td nowrap>규모</td><td>시추 8공</td></tr>
@@ -58,7 +58,7 @@
 
 ### 6. 정읍지역 전력구공사 (신정읍–신계룡) 설계용역
 
-<table>
+<table width="100%">
 <tr><th nowrap>구분</th><th>내용</th></tr>
 <tr><td nowrap>기간</td><td>2026.11 ~ 진행 중</td></tr>
 <tr><td nowrap>규모</td><td>1차 인허가 시추 13공(터널·수직구·개착 구간)</td></tr>
@@ -89,7 +89,7 @@
 
 ### 풍력
 
-<table>
+<table width="100%">
 <tr><th>사업</th><th nowrap>한 일</th></tr>
 <tr><td>해상풍력 지지구조 최적설계를 위한 지반조사</td><td nowrap>지반조사 보고서</td></tr>
 <tr><td>완도 해상풍력 발전사업 인허가·기본설계</td><td nowrap>지반조사</td></tr>
@@ -98,7 +98,7 @@
 
 ### 도로·교량·철도·하천
 
-<table>
+<table width="100%">
 <tr><th>사업</th><th nowrap>한 일</th></tr>
 <tr><td>개화IC 확장공사 실시설계</td><td nowrap>지반조사</td></tr>
 <tr><td>교량 재가설공사 기본·실시설계</td><td nowrap>지반조사</td></tr>
