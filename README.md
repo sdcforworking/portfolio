@@ -40,17 +40,7 @@
 
 ## 주요 과업
 
-```mermaid
-gantt
-  dateFormat YYYY-MM
-  axisFormat %y.%m
-  500kV HVDC 송전선로       :2025-06, 2026-12
-  서산–당진 전력구          :2025-05, 2026-09
-  평택 연결전력구           :2026-04, 2026-11
-  정읍 전력구(신정읍SS 인출) :active, 2026-08, 2026-12
-  용인 반도체 전력구         :active, 2026-10, 2026-12
-  정읍 전력구(신정읍–신계룡) :active, 2026-11, 2026-12
-```
+<img src="assets/timeline.png" width="100%" alt="주요 과업 기간 타임라인">
 
 <table width="100%">
 <tr><th>과업</th><th nowrap>규모</th><th>한 일</th></tr>
