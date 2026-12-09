@@ -71,7 +71,7 @@
 
 <table>
 <tr><th nowrap>분야</th><th>내용</th></tr>
-<tr><td nowrap>지반·지질</td><td>시추조사, 표준관입시험(SPT), 공내재하시험(PMT), 현장투수·수압시험, 탄성파·전기비저항 탐사, RMR 암반분류, 설계지반정수</td></tr>
+<tr><td nowrap>지반·지질</td><td>지반조사 계획·인허가, 시추·현장시험(SPT, 공내재하, 현장투수·수압)·물리탐사(탄성파, 전기비저항) 결과 정리와 해석, RMR 암반분류 취합, 설계지반정수 산정</td></tr>
 <tr><td nowrap>지하수·환경</td><td>수질 분석, 지하수 수위·유속 측정, 토양·지하수 오염조사</td></tr>
 <tr><td nowrap>프로그래밍</td><td>Python (pandas, openpyxl, PyMuPDF, pyproj, scikit-learn, XGBoost, tkinter/customtkinter, PyInstaller), Windows COM 자동화(한글·엑셀), AutoLISP</td></tr>
 <tr><td nowrap>프로그램</td><td>AutoCAD·CADian, XsiteMap(주상도), Illustrator, 한글, Excel, Git, Claude Code</td></tr>
@@ -86,9 +86,3 @@
 - 양양 싱크홀 지하수 조사
 
 → [연구 자세히](research.md)
-
----
-
-## 개인 프로젝트
-
-- 가상자산 모의투자 퀀트 봇: 밴드 리밸런싱·급락 방어·분할 체결, 과최적화를 막는 백테스트 틀 (비공개)
